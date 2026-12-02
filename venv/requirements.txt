@@ -331,7 +331,7 @@ shellingham == 1.5.4
 six == 1.17.0
 sly == 0.5
 sortedcontainers == 2.4.0
-soupsieve == 2.10.0
+soupsieve == 2.10
 spglm == 1.1.0
 spint == 1.1.0
 spreg == 1.9.1
