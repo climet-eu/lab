@@ -1,0 +1,172 @@
+{
+  "packages": {
+    "cockle_fs": {
+      "modules": {
+        "fs": {
+          "commands": ""
+        }
+      },
+      "wasm": true,
+      "build_string": "h84152e7_3",
+      "platform": "emscripten-wasm32",
+      "version": "0.3.0",
+      "channel": "https://prefix.dev/emscripten-forge/6x"
+    },
+    "coreutils": {
+      "modules": {
+        "coreutils": {
+          "commands": "base32,base64,basename,cat,chmod,cp,cut,date,dir,dircolors,dirname,du,echo,env,expr,head,id,join,ln,logname,ls,md5sum,mkdir,mv,nl,pwd,realpath,rm,rmdir,seq,sha1sum,sha224sum,sha256sum,sha384sum,sha512sum,sleep,sort,stat,stty,tail,tee,touch,tr,tty,uname,uniq,vdir,wc"
+        }
+      },
+      "wasm": true,
+      "build_string": "hbf2ed24_3",
+      "platform": "emscripten-wasm32",
+      "version": "9.12",
+      "channel": "https://prefix.dev/emscripten-forge/6x"
+    },
+    "grep": {
+      "wasm": true,
+      "build_string": "h84152e7_1",
+      "platform": "emscripten-wasm32",
+      "version": "3.12",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "grep": {
+          "commands": "grep"
+        }
+      }
+    },
+    "less": {
+      "wasm": true,
+      "build_string": "h0f36635_0",
+      "platform": "emscripten-wasm32",
+      "version": "710",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "less": {
+          "commands": "less"
+        }
+      }
+    },
+    "sed": {
+      "wasm": true,
+      "build_string": "hbf2ed24_1",
+      "platform": "emscripten-wasm32",
+      "version": "4.10",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "sed": {
+          "commands": "sed"
+        }
+      }
+    },
+    "awk": {
+      "wasm": true,
+      "build_string": "hbf2ed24_1",
+      "platform": "emscripten-wasm32",
+      "version": "20260426",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "awk": {
+          "commands": "awk"
+        }
+      }
+    },
+    "findutils": {
+      "modules": {
+        "find": {
+          "commands": "find"
+        }
+      },
+      "wasm": true,
+      "build_string": "hbf2ed24_2",
+      "platform": "emscripten-wasm32",
+      "version": "4.11.0",
+      "channel": "https://prefix.dev/emscripten-forge/6x"
+    },
+    "git2cpp": {
+      "wasm": true,
+      "build_string": "h4b43be4_2",
+      "platform": "emscripten-wasm32",
+      "version": "0.0.13",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "git2cpp": {
+          "commands": "git2cpp"
+        }
+      }
+    },
+    "lua-static": {
+      "modules": {
+        "lua": {
+          "commands": "lua"
+        }
+      },
+      "wasm": true,
+      "build_string": "h84152e7_2",
+      "platform": "emscripten-wasm32",
+      "version": "5.5.1",
+      "channel": "https://prefix.dev/emscripten-forge/6x"
+    },
+    "nano": {
+      "wasm": true,
+      "build_string": "h88ad882_2",
+      "platform": "emscripten-wasm32",
+      "version": "9.3",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "nano": {
+          "commands": "nano"
+        }
+      }
+    },
+    "ripgrep": {
+      "modules": {
+        "rg": {
+          "commands": "rg"
+        }
+      },
+      "wasm": true,
+      "build_string": "h78b4459_0",
+      "platform": "emscripten-wasm32",
+      "version": "16.0.0",
+      "channel": "https://prefix.dev/emscripten-forge/6x"
+    },
+    "tree": {
+      "wasm": true,
+      "build_string": "hbf2ed24_1",
+      "platform": "emscripten-wasm32",
+      "version": "2.3.2",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "tree": {
+          "commands": "tree"
+        }
+      }
+    },
+    "vim": {
+      "wasm": true,
+      "build_string": "h15669cb_1",
+      "platform": "emscripten-wasm32",
+      "version": "9.2.0",
+      "channel": "https://prefix.dev/emscripten-forge/6x",
+      "modules": {
+        "vim": {
+          "commands": "vim"
+        }
+      }
+    }
+  },
+  "aliases": {
+    "dir": "dir --color=auto",
+    "grep": "grep --color=auto",
+    "ls": "ls --color=auto",
+    "ll": "ls -lF",
+    "vdir": "vdir --color=auto",
+    "git": "git2cpp",
+    "vi": "vim"
+  },
+  "environment": {
+    "GIT_CORS_PROXY": "https://cors.climet.eu/"
+  }
+}
