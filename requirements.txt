@@ -1,12 +1,12 @@
 # Jupyter Lite
-jupyterlite-core~=0.8.7
-jupyterlab~=4.6.0
+jupyterlite-core~=0.9.0
+jupyterlab~=4.7.0
 
 # Pyodide kernel
-jupyterlite-pyodide-kernel~=0.8.6
+jupyterlite-pyodide-kernel~=0.9.0
 
 # JupyterLite terminal with /drive access
-jupyterlite-terminal~=1.8.0
+jupyterlite-terminal~=1.9.0
 
 # JupyterLite and JupyterLab: create a fresh session directory
 a-jupyterlite-session~=0.2.3
@@ -33,6 +33,8 @@ jupyterlab-spreadsheet-editor~=0.7.2
 jupyterlab-myst~=2.7.0
 # JupyterLab: view a notebook as a slideshow
 jupyterlab-slideshow~=0.3.4
+# JupyterLite: export notebooks as PDF
+jupyterlite-pdf-exporter~=0.4.0
 
 # JupyterLab extensions with Python APIs (keep versions in sync with venv)
 

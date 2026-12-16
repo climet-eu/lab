@@ -5,8 +5,10 @@
         "showLoadingIndicator": true,
         "exposeAppInBrowser": false,
         "disabledExtensions": [
+            "@jupyterlab/extensionmanager-extension:plugin",
             "@jupyterlab/workspaces-extension",
             "@jupyterlite/application-extension:service-worker-manager",
+            "@jupyterlite/apputils-extension:plugin-manager",
             "@jupyterlite/terminal:service-worker"
         ],
         "enableMemoryStorage": false,
