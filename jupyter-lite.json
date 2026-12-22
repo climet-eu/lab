@@ -16,6 +16,9 @@
         "settingsStorageName": "JupyterLite Storage",
         "terminalsAvailable": true,
         "litePluginSettings": {
+            "@jupyterlite/litegitpuller:plugin": {
+              "corsProxy": "https://cors.climet.eu/"
+            },
             "@jupyterlite/pyodide-kernel-extension:kernel": {
                 "pyodideUrl": "/static/pyodide/pyodide.js",
                 "loadPyodideOptions": {

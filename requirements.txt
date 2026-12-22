@@ -22,7 +22,7 @@ jupyterlab-night~=0.5.2
 # JupyterLab: import files from URLs
 jupyterlab-open-url-parameter~=0.4.0
 # JupyterLite: import a GitHub repo from its URL
-litegitpuller~=0.3.1
+litegitpuller @ https://gist.github.com/juntyr/cea8050ef95e248476f2a0f65841ff7f/raw/2d59d66a09dac97c956ffe6d864839b95c819422/litegitpuller-0.3.1-py3-none-any.whl
 # JupyterLab: read-only access to GitHub repos through an additional file browser
 # FIXME: makes creating new notebooks difficult, as the read-only repo gets priority
 #        blocked on https://github.com/jupyterlab/jupyterlab/issues/15629
